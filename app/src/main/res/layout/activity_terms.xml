@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizTerminos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_encabezado" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Términos y\nCondiciones"
+                android:textColor="@color/texto_principal"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_tarjeta_blanca"
+                android:elevation="2dp"
+                android:lineSpacingExtra="4dp"
+                android:padding="18dp"
+                android:text="1. Propósito de apoyo emocional estudiantil\nEsta aplicación ofrece herramientas de autorregulación, ejercicios de respiración, seguimiento emocional cotidiano, Emotional Quiz Fast y directorio de ayuda para estudiantes. No sustituye la atención de profesionales de la salud mental.\n\n2. Privacidad y resguardo local en SQLite\nTus registros emocionales, evaluaciones y contactos se almacenan localmente en tu dispositivo mediante SQLite y se sincronizan de forma controlada cuando hay conexión a internet.\n\n3. Control del estudiante sobre sus datos\nPuedes consultar, editar o eliminar tus registros y contactos en cualquier momento desde Historial y Mis Contactos, así como actualizar tus credenciales desde Privacidad.\n\n4. Atención inmediata\nAnte situaciones de malestar intenso, utiliza el botón de atención inmediata (!) o comunícate con las líneas de apoyo emocional disponibles las 24 horas."
+                android:textColor="@color/texto_secundario"
+                android:textSize="13.5sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

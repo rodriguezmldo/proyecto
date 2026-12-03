@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizInicioSesion"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="36dp"
+        android:paddingTop="68dp"
+        android:paddingBottom="36dp">
+
+        <ImageView
+            android:id="@+id/ivIconoBienvenida"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:contentDescription="Icono de bienvenida"
+            android:elevation="4dp"
+            android:src="@drawable/ic_smiley_login" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="52dp" />
+
+        <EditText
+            android:id="@+id/etUsuarioInicio"
+            style="@style/CampoTextoPildora"
+            android:autofillHints="username"
+            android:hint="Usuario o correo"
+            android:imeOptions="actionNext"
+            android:inputType="textPersonName" />
+
+        <!-- Campo de contraseña convencional con botón para mostrar/ocultar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_campo_elevado"
+            android:elevation="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingEnd="8dp">
+
+            <EditText
+                android:id="@+id/etContrasenaInicio"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:autofillHints="password"
+                android:background="@null"
+                android:hint="Contraseña"
+                android:imeOptions="actionDone"
+                android:inputType="textPassword"
+                android:singleLine="true"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_sugerencia"
+                android:textSize="15sp" />
+
+            <ImageButton
+                android:id="@+id/btnAlternarContrasenaInicio"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Mostrar u ocultar contraseña"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_ojo_mostrar" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnIniciarSesion"
+            style="@style/BotonMentaPildora"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="34dp"
+            android:text="Iniciar" />
+
+        <TextView
+            android:id="@+id/tvIrARegistro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp"
+            android:text="¿No tienes cuenta? Regístrate"
+            android:textColor="@color/azul_lavanda_oscuro"
+            android:textSize="13.5sp" />
+
+    </LinearLayout>
+</ScrollView>

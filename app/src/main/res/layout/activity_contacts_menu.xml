@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizMenuContactos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_encabezado" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="24dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnIrMisContactos"
+            style="@style/BotonTarjetaBlanca"
+            android:text="Mis Contactos" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnIrCentroAyuda"
+            style="@style/BotonTarjetaBlanca"
+            android:layout_marginTop="20dp"
+            android:text="Centro de Ayuda" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnIrTelefonosAyuda"
+            style="@style/BotonTarjetaBlanca"
+            android:layout_marginTop="20dp"
+            android:text="Teléfono de Ayuda" />
+
+    </LinearLayout>
+</LinearLayout>

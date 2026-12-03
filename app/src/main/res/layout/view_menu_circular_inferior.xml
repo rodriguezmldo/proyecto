@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Velo semitransparente para ambos menús circulares -->
+    <View
+        android:id="@+id/veloMenuCircular"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"
+        android:background="@color/velo_menu_circular"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <!-- Etiqueta discreta del modo Emotional Quiz Fast -->
+    <TextView
+        android:id="@+id/tvEtiquetaQuizRapido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="202dp"
+        android:alpha="0"
+        android:background="@drawable/bg_tarjeta_blanca"
+        android:elevation="9dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="6dp"
+        android:text="Emotional Quiz Fast · Elige tu emoción"
+        android:textColor="@color/texto_principal"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Botón flotante coral oscuro / terracota (!) de atención inmediata -->
+    <TextView
+        android:id="@+id/btnCrisisFlotante"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="74dp"
+        android:background="@drawable/bg_circulo_crisis"
+        android:clickable="true"
+        android:contentDescription="Atención inmediata"
+        android:elevation="6dp"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="!"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- ================================================================ -->
+    <!-- MENÚ CIRCULAR HABITUAL (4 accesos directos sin Emotional Register) -->
+    <!-- ================================================================ -->
+    <LinearLayout
+        android:id="@+id/itemCircularChecking"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnCircularChecking"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Checking"
+            android:elevation="4dp"
+            android:padding="11dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_sub_checking"
+            app:tint="@color/melocoton_suave" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="Checking"
+            android:textColor="@color/texto_principal"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemCircularRespirar"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnCircularRespirar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Respiración"
+            android:elevation="4dp"
+            android:padding="11dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_sub_breathing"
+            app:tint="@color/verde_menta_oscuro" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="Respirar"
+            android:textColor="@color/texto_principal"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemCircularEjercicios"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnCircularEjercicios"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Ejercicios"
+            android:elevation="4dp"
+            android:padding="11dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_sub_exercises"
+            app:tint="@color/azul_lavanda_oscuro" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="Ejercicios"
+            android:textColor="@color/texto_principal"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemCircularAyuda"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnCircularAyuda"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Ayuda"
+            android:elevation="4dp"
+            android:padding="11dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_sub_help"
+            app:tint="@color/coral_terracota" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="Ayuda"
+            android:textColor="@color/texto_principal"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- ================================================================ -->
+    <!-- EMOTIONAL QUIZ FAST (5 emociones definitivas por pulsación larga) -->
+    <!-- ================================================================ -->
+    <LinearLayout
+        android:id="@+id/itemRapidoAlegria"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="9dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnRapidoAlegria"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Alegría"
+            android:elevation="5dp"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_emocion_alegria" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:text="Alegría"
+            android:textColor="@color/texto_principal"
+            android:textSize="9.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemRapidoTristeza"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="9dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnRapidoTristeza"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Tristeza"
+            android:elevation="5dp"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_emocion_tristeza" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:text="Tristeza"
+            android:textColor="@color/texto_principal"
+            android:textSize="9.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemRapidoEnojo"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="9dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnRapidoEnojo"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Enojo"
+            android:elevation="5dp"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_emocion_enojo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:text="Enojo"
+            android:textColor="@color/texto_principal"
+            android:textSize="9.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemRapidoAburrimiento"
+        android:layout_width="76dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="9dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnRapidoAburrimiento"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Aburrimiento"
+            android:elevation="5dp"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_emocion_aburrimiento" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="4dp"
+            android:paddingVertical="1dp"
+            android:text="Aburrimiento"
+            android:textColor="@color/texto_principal"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/itemRapidoAnsiedad"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:alpha="0"
+        android:elevation="9dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageButton
+            android:id="@+id/btnRapidoAnsiedad"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_tarjeta_blanca"
+            android:contentDescription="Ansiedad"
+            android:elevation="5dp"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_emocion_ansiedad" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_radial_label"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:text="Ansiedad"
+            android:textColor="@color/texto_principal"
+            android:textSize="9.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Barra de navegación inferior fija -->
+    <LinearLayout
+        android:id="@+id/contenedorBarraInferior"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_barra_inferior_redondeada"
+        android:clickable="true"
+        android:elevation="10dp"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:weightSum="5">
+
+        <FrameLayout
+            android:id="@+id/pestanaInicio"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center"
+                android:contentDescription="Inicio"
+                android:src="@drawable/ic_nav_home" />
+
+            <View
+                android:id="@+id/indicadorInicio"
+                android:layout_width="20dp"
+                android:layout_height="3dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="5dp"
+                android:background="@color/verde_menta"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/pestanaEstadisticas"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center"
+                android:contentDescription="Estadísticas"
+                android:src="@drawable/ic_nav_stats" />
+
+            <View
+                android:id="@+id/indicadorEstadisticas"
+                android:layout_width="20dp"
+                android:layout_height="3dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="5dp"
+                android:background="@color/verde_menta"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <ImageButton
+                android:id="@+id/btnCentralCircular"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_circulo_centro_menta"
+                android:contentDescription="Menú circular y Emotional Quiz Fast"
+                android:elevation="4dp"
+                android:padding="11dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_nav_center_bars" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/pestanaHistorial"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center"
+                android:contentDescription="Historial"
+                android:src="@drawable/ic_nav_history" />
+
+            <View
+                android:id="@+id/indicadorHistorial"
+                android:layout_width="20dp"
+                android:layout_height="3dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="5dp"
+                android:background="@color/verde_menta"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/pestanaConfiguracion"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+
+            <FrameLayout
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Configuración"
+                    android:src="@drawable/ic_nav_settings" />
+
+                <!-- Punto rojo cuando faltan datos del perfil -->
+                <View
+                    android:id="@+id/puntoNotificacionConfig"
+                    android:layout_width="9dp"
+                    android:layout_height="9dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_punto_rojo"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <View
+                android:id="@+id/indicadorConfiguracion"
+                android:layout_width="20dp"
+                android:layout_height="3dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="5dp"
+                android:background="@color/verde_menta"
+                android:visibility="gone" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</merge>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/encabezadoRaiz"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:background="@color/fondo_principal"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+
+    <ImageButton
+        android:id="@+id/btnEncabezadoRegresar"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="10dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Regresar"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_back_circle" />
+
+    <TextView
+        android:id="@+id/tvEncabezadoTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Título"
+        android:textColor="@color/texto_principal"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btnEncabezadoAccion"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Acción"
+        android:padding="7dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_sincronizar"
+        android:visibility="gone" />
+
+</LinearLayout>

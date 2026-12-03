@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizChecking"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingBottom="62dp">
+
+        <include layout="@layout/include_encabezado" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:paddingBottom="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="18dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="28dp">
+
+                <!-- Selector de las 5 emociones definitivas conservando el efecto de resaltado/difuminado -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_tarjeta_blanca"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="10dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:weightSum="5">
+
+                        <ImageButton
+                            android:id="@+id/chkEmocionAlegria"
+                            android:layout_width="0dp"
+                            android:layout_height="38dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Alegría"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_emocion_alegria" />
+
+                        <ImageButton
+                            android:id="@+id/chkEmocionTristeza"
+                            android:layout_width="0dp"
+                            android:layout_height="38dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Tristeza"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_emocion_tristeza" />
+
+                        <ImageButton
+                            android:id="@+id/chkEmocionEnojo"
+                            android:layout_width="0dp"
+                            android:layout_height="38dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Enojo"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_emocion_enojo" />
+
+                        <ImageButton
+                            android:id="@+id/chkEmocionAburrimiento"
+                            android:layout_width="0dp"
+                            android:layout_height="38dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Aburrimiento"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_emocion_aburrimiento" />
+
+                        <ImageButton
+                            android:id="@+id/chkEmocionAnsiedad"
+                            android:layout_width="0dp"
+                            android:layout_height="38dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Ansiedad"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_emocion_ansiedad" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvEmocionSeleccionadaChecking"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="Emoción seleccionada: Alegría"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Preguntas de opción múltiple (5)"
+                    android:textColor="@color/texto_principal"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/contenedorPreguntasMultiples"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="Preguntas abiertas de reflexión (5)"
+                    android:textColor="@color/texto_principal"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/contenedorPreguntasAbiertas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnEnviarChecking"
+                    style="@style/BotonMentaPildora"
+                    android:layout_width="160dp"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="18dp"
+                    android:text="Enviar Checking" />
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <com.example.proyecto_mobiles.ui.componentes.MenuCircularInferiorVista
+        android:id="@+id/menuCircularInferior"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

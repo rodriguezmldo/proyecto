@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Círculo principal verde menta dentro de la zona segura adaptativa (66dp) -->
+    <path
+        android:fillColor="#82C09A"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+    <!-- Aro interior sutil -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.45"
+        android:strokeWidth="1.8"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z" />
+    <!-- Brote/hoja de calma en la parte superior -->
+    <path
+        android:fillColor="#4E8C69"
+        android:pathData="M54,23 C54,16 61,13 65,15 C64,20 59,23 54,23 Z" />
+    <path
+        android:fillColor="#F5A683"
+        android:pathData="M54,23 C54,17 48,14 44,16 C45,20.5 49.5,23 54,23 Z" />
+    <!-- Expresión serena y amigable -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2"
+        android:pathData="M44.5,47 L44.5,52.5 M63.5,47 L63.5,52.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2"
+        android:pathData="M40.5,60.5 C45,69.5 63,69.5 67.5,60.5" />
+</vector>

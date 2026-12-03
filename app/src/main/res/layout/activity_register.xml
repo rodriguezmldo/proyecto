@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizRegistroUsuario"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="32dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registro"
+            android:textColor="@color/texto_principal"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etRegNombre"
+            style="@style/CampoTextoPildora"
+            android:layout_marginTop="28dp"
+            android:hint="Nombre"
+            android:imeOptions="actionNext"
+            android:inputType="textPersonName|textCapWords" />
+
+        <EditText
+            android:id="@+id/etRegCorreo"
+            style="@style/CampoTextoPildora"
+            android:layout_marginTop="16dp"
+            android:hint="Correo"
+            android:imeOptions="actionNext"
+            android:inputType="textEmailAddress" />
+
+        <!-- Fecha de nacimiento: ingreso manual DD/MM/AAAA + icono de calendario sincronizado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_campo_elevado"
+            android:elevation="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingEnd="8dp">
+
+            <EditText
+                android:id="@+id/etRegFechaNacimiento"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:digits="0123456789/"
+                android:hint="DD/MM/AAAA"
+                android:imeOptions="actionNext"
+                android:inputType="number"
+                android:maxLength="10"
+                android:singleLine="true"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_sugerencia"
+                android:textSize="15sp" />
+
+            <ImageButton
+                android:id="@+id/btnRegCalendario"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Seleccionar fecha en calendario"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_calendario_campo" />
+        </LinearLayout>
+
+        <!-- Contraseña convencional con mostrar/ocultar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_campo_elevado"
+            android:elevation="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingEnd="8dp">
+
+            <EditText
+                android:id="@+id/etRegContrasena"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="Contraseña"
+                android:imeOptions="actionNext"
+                android:inputType="textPassword"
+                android:singleLine="true"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_sugerencia"
+                android:textSize="15sp" />
+
+            <ImageButton
+                android:id="@+id/btnAlternarRegPass"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Mostrar u ocultar contraseña"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_ojo_mostrar" />
+        </LinearLayout>
+
+        <!-- Confirmar contraseña con mostrar/ocultar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_campo_elevado"
+            android:elevation="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingEnd="8dp">
+
+            <EditText
+                android:id="@+id/etRegConfirmar"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="Confirma contraseña"
+                android:imeOptions="actionDone"
+                android:inputType="textPassword"
+                android:singleLine="true"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_sugerencia"
+                android:textSize="15sp" />
+
+            <ImageButton
+                android:id="@+id/btnAlternarRegConfirmar"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Mostrar u ocultar confirmación"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_ojo_mostrar" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRegistrarUsuario"
+            style="@style/BotonMentaPildora"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="34dp"
+            android:text="Registrar" />
+
+    </LinearLayout>
+</ScrollView>

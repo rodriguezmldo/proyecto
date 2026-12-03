@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF1F2D3D</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta base pastel -->
+    <color name="fondo_principal">#FFEBF2FA</color>
+    <color name="superficie_blanca">#FFFFFFFF</color>
+    <color name="superficie_suave">#FFF7FAFE</color>
+
+    <!-- Verde menta / Sage (#82C09A) -->
+    <color name="verde_menta">#FF82C09A</color>
+    <color name="verde_menta_oscuro">#FF4E8C69</color>
+    <color name="verde_menta_suave">#FFD8EFE1</color>
+
+    <!-- Azul suave / Lavanda (#96B2DB) -->
+    <color name="azul_lavanda">#FF96B2DB</color>
+    <color name="azul_lavanda_oscuro">#FF5D81B6</color>
+    <color name="azul_lavanda_suave">#FFDCE7F7</color>
+
+    <!-- Melocotón / Coral suave (#F5A683) -->
+    <color name="melocoton_suave">#FFF5A683</color>
+    <color name="melocoton_claro">#FFFBD5C3</color>
+
+    <!-- Coral oscuro / Terracota (#E07A5F) -->
+    <color name="coral_terracota">#FFE07A5F</color>
+    <color name="coral_terracota_oscuro">#FFC45E44</color>
+
+    <!-- 5 Emociones definitivas -->
+    <color name="emocion_alegria">#FFF4C430</color>
+    <color name="emocion_tristeza">#FF4A90E2</color>
+    <color name="emocion_enojo">#FFE04F4F</color>
+    <color name="emocion_aburrimiento">#FF9AA5B1</color>
+    <color name="emocion_ansiedad">#FFF28C38</color>
+
+    <!-- Notificaciones y estados -->
+    <color name="punto_alerta_rojo">#FFE53935</color>
+    <color name="fondo_no_leida">#FFE3EEFA</color>
+
+    <!-- Texto, bordes y navegación -->
+    <color name="texto_principal">#FF22303F</color>
+    <color name="texto_secundario">#FF5C6B7A</color>
+    <color name="texto_sugerencia">#FF8A98A8</color>
+    <color name="borde_sutil">#FFD7E3F0</color>
+    <color name="fondo_barra_inferior">#FFFFFFFF</color>
+    <color name="icono_nav_activo">#FF2E4053</color>
+    <color name="icono_nav_inactivo">#FF768595</color>
+    <color name="velo_menu_circular">#701B2838</color>
+</resources>
