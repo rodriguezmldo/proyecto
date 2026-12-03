@@ -32,6 +32,12 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 public class RepositorioEmocional {
 
+
+
+
+
+
+
     public interface CallbackResultado<T> {
         void alCompletar(T resultado);
     }
@@ -144,7 +150,7 @@ public class RepositorioEmocional {
                 ContentValues cv = new ContentValues();
                 cv.put("nombre", nuevo.nombre);
                 cv.put("nombre_usuario", usuarioFinal);
-                cv.put("correo", nuevo.correo);
+                cv.put("correos", nuevo.correo);
                 cv.put("fecha_nacimiento", nuevo.fechaNacimiento);
                 cv.put("telefono", "");
                 cv.put("direccion", "");

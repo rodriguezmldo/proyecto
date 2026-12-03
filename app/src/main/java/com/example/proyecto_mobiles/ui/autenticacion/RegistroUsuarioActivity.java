@@ -30,6 +30,12 @@ import java.util.Locale;
 
 public class RegistroUsuarioActivity extends AppCompatActivity {
 
+
+
+
+
+
+
     private boolean passVisible = false;
     private boolean confirmarVisible = false;
 
@@ -104,7 +110,7 @@ public class RegistroUsuarioActivity extends AppCompatActivity {
             nuevo.contrasena = contrasena;
 
             RepositorioEmocional.obtenerInstancia(this).registrarUsuario(nuevo, id -> {
-                if (id > 0) {
+                if (id == 0) {
                     solicitarPermisoNotificacionesInicial();
                 } else {
                     Toast.makeText(this, "No se pudo crear la cuenta. Verifica que el correo no esté registrado.",

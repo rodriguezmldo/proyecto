@@ -13,6 +13,10 @@ import com.example.proyecto_mobiles.ui.util.NavegacionUtil;
 
 public class AyudaActivity extends AppCompatActivity {
 
+
+
+
+
     public static final String EXTRA_MODO_CRISIS = "extra_modo_crisis";
     private View tvBannerCrisis;
     private MenuCircularInferiorVista menuCircular;
@@ -41,7 +45,6 @@ public class AyudaActivity extends AppCompatActivity {
                 if (menuCircular.estaAbierto()) {
                     menuCircular.cerrarMenuActual(null);
                 } else {
-                    finish();
                     overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
                 }
             }

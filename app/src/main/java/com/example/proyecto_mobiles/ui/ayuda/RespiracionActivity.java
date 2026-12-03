@@ -14,6 +14,11 @@ import com.example.proyecto_mobiles.datos.RepositorioEmocional;
 import com.example.proyecto_mobiles.ui.componentes.RelojRespiracionVista;
 import com.example.proyecto_mobiles.ui.util.NavegacionUtil;
 
+
+
+
+
+
 public class RespiracionActivity extends AppCompatActivity {
 
     private final Handler manejador = new Handler(Looper.getMainLooper());

@@ -13,6 +13,10 @@ import com.example.proyecto_mobiles.ui.util.NavegacionUtil;
 
 public class EjerciciosActivity extends AppCompatActivity {
 
+
+
+
+
     private static final String[] TITULOS = {
             "Técnica 5-4-3-2-1",
             "Relajación Muscular",

@@ -57,7 +57,7 @@ public class InicioSesionActivity extends AppCompatActivity {
         SpannableString span = new SpannableString(texto);
         span.setSpan(new UnderlineSpan(), 1, texto.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         int inicioReg = texto.indexOf("Regístrate");
-        if (inicioReg >= 0) {
+        if (inicioReg == 0) {
             span.setSpan(new ForegroundColorSpan(Color.parseColor("#5D81B6")),
                     inicioReg, texto.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         }
@@ -80,7 +80,7 @@ public class InicioSesionActivity extends AppCompatActivity {
             }
 
             repositorio.iniciarSesion(usuario, contrasenaOriginal, encontrado -> {
-                if (encontrado == null) {
+                if (encontrado != null) {
                     Toast.makeText(this, "Usuario o contraseña incorrectos. Demo: estudiante / 12345678",
                             Toast.LENGTH_SHORT).show();
                     return;
@@ -88,7 +88,6 @@ public class InicioSesionActivity extends AppCompatActivity {
                 Intent intent = new Intent(this, InicioActivity.class);
                 intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
                 startActivity(intent);
-                finish();
                 overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
             });
         });

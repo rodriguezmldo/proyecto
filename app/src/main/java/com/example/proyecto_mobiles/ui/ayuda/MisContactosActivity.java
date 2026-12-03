@@ -20,6 +20,10 @@ import com.example.proyecto_mobiles.datos.RepositorioEmocional;
 import com.example.proyecto_mobiles.modelo.ContactoConfianza;
 import com.example.proyecto_mobiles.ui.util.NavegacionUtil;
 
+
+
+
+
 public class MisContactosActivity extends AppCompatActivity {
 
     private LinearLayout contenedorContactos;

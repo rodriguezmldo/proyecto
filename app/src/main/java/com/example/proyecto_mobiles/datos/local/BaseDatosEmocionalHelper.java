@@ -7,9 +7,12 @@ import android.database.sqlite.SQLiteOpenHelper;
 
 import com.example.proyecto_mobiles.ui.util.FechasCalendarioUtil;
 
+
+
+
 public class BaseDatosEmocionalHelper extends SQLiteOpenHelper {
 
-    public static final String NOMBRE_BD = "apoyo_emocional_estudiantil.db";
+    public static final String NOMBRE_BD = "apoyo_emocional_estudiantils.db";
     public static final int VERSION_BD = 3;
 
     public static final String TABLA_USUARIOS = "usuarios";
